@@ -1,0 +1,50 @@
+/* Custom CSS for admin settings page */
+.settings-section-title {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+/* Fix tab content spacing */
+.tab-content {
+    padding-top: 1rem;
+}
+
+.tab-pane {
+    margin-bottom: 1rem;
+}
+
+/* Fix for excessive padding/margins */
+.settings-section {
+    margin-bottom: 2rem;
+}
+
+/* Ensure all form elements are properly aligned */
+.form-label {
+    margin-bottom: 0.5rem;
+}
+
+/* Consistent spacing in tab content */
+.tab-pane {
+    padding: 1rem 0.5rem;
+}
+
+/* Fix system information spacing */
+.system-info-card {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* Fix for Bootstrap tab spacing */
+.nav-tabs .nav-link {
+    padding: 0.75rem 1rem;
+}
+
+/* Ensure tab panes have consistent spacing */
+.tab-pane > form > .settings-section:first-child {
+    margin-top: 0;
+}
+
+/* Fix for scrolling issue */
+.tab-content {
+    overflow: visible;
+}
